@@ -8,12 +8,10 @@ This project will take you through the full PCB design process of a boost conver
 2. Schematic creation:
    * Clearly defining circuits and connections without the clutter of physical implementation
    * Running DRC to catch definition errors before they break our board layout
-3. Simulation:
-   * Simulating the circuits defined in the schematic to verify our intentions
-4. Board Layout & Routing:
+3. Board Layout & Routing:
    * Determining an optimal arrangement for components and routing connections, the physical implementation
    * Running DRC to verify our implementation is manufacturable and repeating anything in steps 2-4 to resolve issues
-6. File Export:
+4. File Export:
    * Generating gerber files that manufacturers can use to produce the board design
 
 This is an **involved process** and will likely take 3-4 hours, but please put some real time and effort in as you will need every skill you develop here.\
