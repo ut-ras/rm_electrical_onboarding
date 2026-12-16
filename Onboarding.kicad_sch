@@ -6072,14 +6072,6 @@
 		(uuid "e2b9beea-2f0d-4f15-a0b4-0e07cb1967c6")
 	)
 	(no_connect
-		(at 215.265 127)
-		(uuid "f1f92277-3708-4969-8e89-86407792565d")
-	)
-	(no_connect
-		(at 225.425 111.76)
-		(uuid "f3161d04-d648-479e-904e-d87bdb9b56fb")
-	)
-	(no_connect
 		(at 215.265 134.62)
 		(uuid "f3890842-e5c8-4f66-8199-f96353cf36f3")
 	)
@@ -6160,6 +6152,16 @@
 			(type default)
 		)
 		(uuid "0ba25c04-c60d-4bff-a891-20354210c393")
+	)
+	(wire
+		(pts
+			(xy 225.425 111.76) (xy 227.33 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c14b52f-74e8-4ac5-8efe-e6eeb654f27b")
 	)
 	(wire
 		(pts
@@ -7643,6 +7645,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 127) (xy 215.265 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eccebc25-cf6e-4019-9eeb-2e163977e043")
+	)
+	(wire
+		(pts
 			(xy 21.59 187.96) (xy 21.59 189.23)
 		)
 		(stroke
@@ -8083,17 +8095,17 @@
 	)
 	(global_label "SD"
 		(shape input)
-		(at 248.92 125.095 180)
+		(at 227.33 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "4865c3f0-b0b3-4aca-9f92-5d6340e7c549")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.5347 125.095 0)
+			(at 232.7947 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,7 +8113,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -8275,7 +8287,7 @@
 	)
 	(global_label "I_FAULT"
 		(shape input)
-		(at 248.92 121.285 180)
+		(at 213.36 127 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8285,7 +8297,7 @@
 		)
 		(uuid "892cda1b-a2f5-4f9b-8cef-d4261860a330")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 238.859 121.285 0)
+			(at 203.299 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8971,7 +8983,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Onboarding:973582101"
 			(at 165.1 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9048,7 +9060,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
+		(property "Footprint" "Onboarding:SLW1116297AD"
 			(at 111.76 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9464,7 +9476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:Littelfuse_PolyZen-LS"
+		(property "Footprint" "Onboarding:1.5KE75A"
 			(at 77.47 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9627,7 +9639,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 209.55 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9783,7 +9795,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Onboarding:973582101"
 			(at 24.13 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -9861,7 +9873,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 217.17 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9942,7 +9954,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 236.22 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -10621,7 +10633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Schurter_OG_Lateral_P15.00x5.00mm_D1.3mm_Horizontal"
+		(property "Footprint" "Onboarding:696108003002"
 			(at 39.37 32.893 90)
 			(hide yes)
 			(show_name no)
@@ -10834,7 +10846,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 20.0152 95.885 0)
 			(hide yes)
 			(show_name no)
@@ -12200,7 +12212,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Robomaster_ICs:IQE020N04LM6CGSCATMA1"
+		(property "Footprint" "RM_ICs:IQE020N04LM6CGSCATMA1"
 			(at 91.44 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12657,7 +12669,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 254 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -12738,7 +12750,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 250.19 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12896,7 +12908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 227.33 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13053,7 +13065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Passives:SOIC127P600X168-9N"
+		(property "Footprint" "RM_ICs:SOIC127P600X175-9N"
 			(at 62.23 195.25 0)
 			(hide yes)
 			(show_name no)
@@ -14491,7 +14503,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Onboarding:973582100"
 			(at 24.13 47.625 0)
 			(hide yes)
 			(show_name no)
@@ -14885,7 +14897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 54.9402 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -15204,7 +15216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 147.32 46.355 0)
 			(hide yes)
 			(show_name no)
@@ -15653,7 +15665,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Onboarding:973582100"
 			(at 165.1 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15731,7 +15743,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
 			(at 44.45 36.195 0)
 			(hide yes)
 			(show_name no)
@@ -15984,7 +15996,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 273.05 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17019,7 +17031,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 190.5 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17294,7 +17306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 271.78 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -18323,7 +18335,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Robomaster_ICs:IQE020N04LM6CGSCATMA1"
+		(property "Footprint" "RM_ICs:IQE020N04LM6CGSCATMA1"
 			(at 91.44 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -19082,7 +19094,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Robomaster_Conn:TP_Passive"
+		(property "Footprint" "RM_Connectors:TP_Passive"
 			(at 196.85 29.21 0)
 			(hide yes)
 			(show_name no)
