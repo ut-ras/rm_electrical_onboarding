@@ -5,11 +5,12 @@
 	(uuid "7a62b4c8-8e67-49cc-b34f-4afa61c5c334")
 	(paper "A4")
 	(title_block
-		(title "Onboarding Project: 24V-48V Boost Converter")
-		(date "[Insert date here...]")
+		(title "Onboarding Reference: 48V-24V Boost Converter")
+		(date "2026-12-16")
 		(rev "1")
 		(company "UT IEEE Stampede")
-		(comment 1 "[Your name here...]")
+		(comment 1 "Egan Wang")
+		(comment 2 "ew23776")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
