@@ -10,6 +10,7 @@
 		(rev "1")
 		(company "UT IEEE Stampede")
 		(comment 1 "[Your name here...]")
+		(comment 2 "[Your EID here...]")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"

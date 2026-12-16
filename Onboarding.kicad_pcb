@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Onboarding Project - PCB Layout")
+		(date "[Insert date here...]")
+		(rev "1")
+		(company "UT Stampede")
+		(comment 1 "[Your name here...]")
+		(comment 2 "[Your EID here...]")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
