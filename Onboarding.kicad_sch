@@ -5,7 +5,7 @@
 	(uuid "7a62b4c8-8e67-49cc-b34f-4afa61c5c334")
 	(paper "A4")
 	(title_block
-		(title "Onboarding Reference: 48V-24V Boost Converter")
+		(title "Onboarding Reference: 24V-12V Buck Converter")
 		(date "2026-12-16")
 		(rev "1")
 		(company "UT IEEE Stampede")
